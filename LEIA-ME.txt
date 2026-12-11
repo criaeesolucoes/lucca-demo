@@ -1,0 +1,35 @@
+LUCCA — DEMO CONCEITUAL V1.0
+===========================
+
+O QUE ESTÁ INCLUÍDO
+- Identidade visual original com logo e ícones próprios, baseada no conceito aprovado.
+- PWA responsivo (iPhone e desktop), quatro áreas: Início, Notificações, Ações, Integrações.
+- Dados fictícios para Visitas, Luna e CRIAE Gestão.
+- Lembretes demonstrativos e preferências de antecedência que ficam neste navegador.
+- Ações SIMULADAS com confirmação: conta paga, lembrete confirmado, pedido entregue.
+- Assistente demonstrativo baseado em regras, sem uso de IA paga ou acesso externo.
+- Botão para testar notificação do sistema quando permitido pelo navegador; a notificação
+  não é programada nem funciona como push remoto com o app fechado.
+- Instalação PWA e cache para uso offline após primeira abertura online.
+- Botão para reiniciar todos os dados fictícios.
+
+IMPORTANTE: NENHUM APLICATIVO REAL ESTÁ CONECTADO
+Esta demo NÃO acessa os bancos do Luna, CRIAE Gestão ou Visitas.
+Google Drive é uma integração PLANEJADA, não ativada nesta versão.
+As ações NÃO alteram nenhum registro real. O chat não usa modelo de IA externo.
+Para sincronização real e notificações push recorrentes será necessária uma etapa futura
+com autenticação, backend/serviço de envio e controle de permissões.
+
+COMO PUBLICAR (CLOUDFLARE PAGES)
+1. Crie um NOVO projeto Pages para o Lucca, separado dos 3 apps existentes.
+2. Extraia este ZIP (ou envie os arquivos como diretório de deploy).
+3. Mantenha index.html, styles.css, app.js, sw.js, manifest.webmanifest e assets/ juntos.
+4. Abra a URL HTTPS publicada. No iPhone, Safari > Compartilhar > Adicionar à Tela de Início.
+5. Não sobrescreva nem substitua os projetos existentes do Luna, Visitas ou CRIAE.
+
+OBSERVAÇÕES
+- Dados fictícios e preferências salvos no localStorage do navegador (sem Drive).
+- Para teste de notificação de sistema, clique em "Testar aviso" e permita notificações
+  se o iPhone/navegador oferecer essa opção.
+- Tudo é livre de bibliotecas remotas e não exige pagamento.
+- As horas e compromissos exibidos são ilustrativos e não datas reais.
